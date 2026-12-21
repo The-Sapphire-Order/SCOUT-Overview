@@ -384,3 +384,6 @@ S.C.O.U.T. is developed and maintained by **The Sapphire Order**, a community of
 <p align="center">
   <img src="assets/sapphireorder.png" alt="The Sapphire Order" width="48">
 </p>
+<p align="center">
+  <img src="assets/signature.png" alt="The Sapphire Order" width="48">
+</p>
