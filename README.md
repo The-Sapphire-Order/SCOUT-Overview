@@ -382,7 +382,7 @@ Nothing.
 S.C.O.U.T. is developed and maintained by **The Sapphire Order**, a community of safety-focused groups. For security reasons, individual contributors are not named.
 
 <p align="center">
-  <img src="assets/sapphireorder.png" alt="The Sapphire Order" width="48">
+  <img src="assets/sapphireorder.png" alt="The Sapphire Order" width="55">
 </p>
 <p align="center">
   <img src="assets/signature.png" alt="The Sapphire Order" width="200">
