@@ -21,8 +21,8 @@
 <!-- SCOUT-STATS-START -->
 | Metric | Count | Meaning |
 |---|---|---|
-| **Total Detections** | **30,021** | Accounts identified by S.C.O.U.T. |
-| **Active Threats** | **24,247** | Flagged accounts that moderation has not removed |
+| **Total Detections** | **30,023** | Accounts identified by S.C.O.U.T. |
+| **Active Threats** | **24,249** | Flagged accounts that moderation has not removed |
 | **Flagged Groups** | **672** | ERP and fetish groups in the flagged list |
 | **Accounts Terminated** | **5,774** | Detected by S.C.O.U.T., later banned by Roblox |
 <!-- SCOUT-STATS-END -->
